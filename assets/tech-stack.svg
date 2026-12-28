@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 482 276" width="482" height="276">
+  <defs></defs>
+  
+  <rect x="0.5" y="0.5" width="481" height="275" rx="14" fill="#1E1E1E" stroke="#303030" stroke-width="1"/>
+  <text x="20" y="30" fill="#EDEDED" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">TECH STACK</text>
+  
+  <g>
+        <rect x="20" y="46" width="82" height="98" rx="10" fill="#161616" stroke="#303030"/>
+        <rect x="45" y="58" width="32" height="32" rx="6" fill="#FFB020"/>
+        <text x="61" y="78" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="800">PY</text>
+        <text x="61" y="110" text-anchor="middle" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600">Python</text>
+        <rect x="35" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="46" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="57" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="68" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="79" y="125" width="8" height="8" rx="2" fill="#FFB020"/>
+      </g><g>
+        <rect x="110" y="46" width="82" height="98" rx="10" fill="#161616" stroke="#303030"/>
+        <rect x="135" y="58" width="32" height="32" rx="6" fill="#FFD270"/>
+        <text x="151" y="78" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="800">TF</text>
+        <text x="151" y="110" text-anchor="middle" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600">TensorFlow</text>
+        <rect x="125" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="136" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="147" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="158" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="169" y="125" width="8" height="8" rx="2" fill="#242424"/>
+      </g><g>
+        <rect x="200" y="46" width="82" height="98" rx="10" fill="#161616" stroke="#303030"/>
+        <rect x="225" y="58" width="32" height="32" rx="6" fill="#FFB020"/>
+        <text x="241" y="78" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="800">CV</text>
+        <text x="241" y="110" text-anchor="middle" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600">Vision CNN</text>
+        <rect x="215" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="226" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="237" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="248" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="259" y="125" width="8" height="8" rx="2" fill="#242424"/>
+      </g><g>
+        <rect x="290" y="46" width="82" height="98" rx="10" fill="#161616" stroke="#303030"/>
+        <rect x="315" y="58" width="32" height="32" rx="6" fill="#FFD270"/>
+        <text x="331" y="78" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="800">AG</text>
+        <text x="331" y="110" text-anchor="middle" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600">AI Agents</text>
+        <rect x="305" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="316" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="327" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="338" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="349" y="125" width="8" height="8" rx="2" fill="#242424"/>
+      </g><g>
+        <rect x="380" y="46" width="82" height="98" rx="10" fill="#161616" stroke="#303030"/>
+        <rect x="405" y="58" width="32" height="32" rx="6" fill="#FFB020"/>
+        <text x="421" y="78" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="800">N8</text>
+        <text x="421" y="110" text-anchor="middle" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600">n8n Auto</text>
+        <rect x="395" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="406" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="417" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="428" y="125" width="8" height="8" rx="2" fill="#FFB020"/><rect x="439" y="125" width="8" height="8" rx="2" fill="#242424"/>
+      </g><g>
+        <rect x="20" y="154" width="82" height="98" rx="10" fill="#161616" stroke="#303030"/>
+        <rect x="45" y="166" width="32" height="32" rx="6" fill="#FFD270"/>
+        <text x="61" y="186" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="800">JN</text>
+        <text x="61" y="218" text-anchor="middle" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600">Jupyter</text>
+        <rect x="35" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="46" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="57" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="68" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="79" y="233" width="8" height="8" rx="2" fill="#242424"/>
+      </g><g>
+        <rect x="110" y="154" width="82" height="98" rx="10" fill="#161616" stroke="#303030"/>
+        <rect x="135" y="166" width="32" height="32" rx="6" fill="#FFB020"/>
+        <text x="151" y="186" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="800">JS</text>
+        <text x="151" y="218" text-anchor="middle" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600">JavaScript</text>
+        <rect x="125" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="136" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="147" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="158" y="233" width="8" height="8" rx="2" fill="#242424"/><rect x="169" y="233" width="8" height="8" rx="2" fill="#242424"/>
+      </g><g>
+        <rect x="200" y="154" width="82" height="98" rx="10" fill="#161616" stroke="#303030"/>
+        <rect x="225" y="166" width="32" height="32" rx="6" fill="#FFD270"/>
+        <text x="241" y="186" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="800">H5</text>
+        <text x="241" y="218" text-anchor="middle" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600">HTML5</text>
+        <rect x="215" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="226" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="237" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="248" y="233" width="8" height="8" rx="2" fill="#242424"/><rect x="259" y="233" width="8" height="8" rx="2" fill="#242424"/>
+      </g><g>
+        <rect x="290" y="154" width="82" height="98" rx="10" fill="#161616" stroke="#303030"/>
+        <rect x="315" y="166" width="32" height="32" rx="6" fill="#FFB020"/>
+        <text x="331" y="186" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="800">C3</text>
+        <text x="331" y="218" text-anchor="middle" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600">CSS3</text>
+        <rect x="305" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="316" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="327" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="338" y="233" width="8" height="8" rx="2" fill="#242424"/><rect x="349" y="233" width="8" height="8" rx="2" fill="#242424"/>
+      </g><g>
+        <rect x="380" y="154" width="82" height="98" rx="10" fill="#161616" stroke="#303030"/>
+        <rect x="405" y="166" width="32" height="32" rx="6" fill="#FFD270"/>
+        <text x="421" y="186" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="800">GA</text>
+        <text x="421" y="218" text-anchor="middle" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600">GH Actions</text>
+        <rect x="395" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="406" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="417" y="233" width="8" height="8" rx="2" fill="#FFB020"/><rect x="428" y="233" width="8" height="8" rx="2" fill="#242424"/><rect x="439" y="233" width="8" height="8" rx="2" fill="#242424"/>
+      </g>
+</svg>
