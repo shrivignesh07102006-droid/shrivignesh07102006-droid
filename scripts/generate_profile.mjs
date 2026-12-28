@@ -53,10 +53,16 @@ const CURATED_REPO_COPY = {
     footer: 'Python · AI Agents',
   },
   'hackerrank-hackathon-october-edition-': {
+    title: 'HackerRank Orchestrate — Oct Edition',
+    desc: 'GDPR compliance & Ghost Data Auditor autonomous agent with policy checks.',
     logLabel: 'Orchestrate-Oct · GDPR Ghost Data Auditor',
+    footer: 'Python · AI Agents',
   },
   'hackerrank-hackathon-september-edition-': {
+    title: 'HackerRank Orchestrate — Sep Edition',
+    desc: '"Buy or Wait?" intelligent affordability advisor agent built for HackerRank.',
     logLabel: 'Orchestrate-Sep · Buy or Wait Fin Agent',
+    footer: 'Python · AI Agents',
   },
   website: {
     title: 'NeuralCanvas (website)',
@@ -238,22 +244,32 @@ async function fetchLiveStats(fallback) {
       return [sha, truncate(rawHeadline, 42)];
     });
 
-    // Build live Featured Projects (prefer pinnedItems first, backfill from newest non-excluded public repos)
+    // Build live Featured Projects: pinned first, then any newly uploaded public repos, then core flagships
+    const FLAGSHIP_ORDER = [
+      'construction-site-safety-monitoring-system',
+      'hackerrank-hackathon-december-edition',
+      'website',
+      'shrivignesh-2006',
+    ];
     const picked = [];
     const seen = new Set();
-    for (const pr of user.pinnedItems?.nodes || []) {
-      const low = (pr?.name || '').toLowerCase();
-      if (!pr?.name || EXCLUDED_REPOS.has(low) || low === login.toLowerCase() || seen.has(low)) continue;
-      seen.add(low);
-      picked.push(pr);
-    }
-    for (const repo of visibleRepos) {
-      if (picked.length >= 4) break;
-      const low = (repo.name || '').toLowerCase();
-      if (seen.has(low)) continue;
+    const tryAdd = (repo) => {
+      if (!repo?.name || picked.length >= 4) return;
+      const low = repo.name.toLowerCase();
+      if (EXCLUDED_REPOS.has(low) || low === login.toLowerCase() || seen.has(low)) return;
       seen.add(low);
       picked.push(repo);
+    };
+
+    for (const pr of user.pinnedItems?.nodes || []) tryAdd(pr);
+    for (const repo of visibleRepos) {
+      if (!CURATED_REPO_COPY[repo.name.toLowerCase()]) tryAdd(repo);
     }
+    for (const fname of FLAGSHIP_ORDER) {
+      const match = visibleRepos.find((r) => r.name.toLowerCase() === fname);
+      if (match) tryAdd(match);
+    }
+    for (const repo of visibleRepos) tryAdd(repo);
 
     const featuredRepos = picked.slice(0, 4).map((r) => {
       const key = (r.name || '').toLowerCase();
