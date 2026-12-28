@@ -10,31 +10,31 @@
         <rect x="42" y="68" width="12" height="12" rx="2" fill="#FFD270">
           <animate attributeName="opacity" values="0.2;1;1;0.3" keyTimes="0;0.22;0.88;1" dur="9s" begin="0.00s" repeatCount="indefinite"/>
         </rect>
-        <text x="66" y="78" fill="#FFD270" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">8b21e04</text>
-        <text x="132" y="78" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="12.5">Safety-Monitoring-CNN · 4-Class CCTV PPE</text>
+        <text x="66" y="78" fill="#FFD270" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">0d32547</text>
+        <text x="132" y="78" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="12.5">Orchestrate-Dec · Budget &amp; 5-Pillar Agent</text>
       </g><g>
         <rect x="42" y="108" width="12" height="12" rx="2" fill="#FFD270">
           <animate attributeName="opacity" values="0.2;1;1;0.3" keyTimes="0;0.22;0.88;1" dur="9s" begin="0.28s" repeatCount="indefinite"/>
         </rect>
-        <text x="66" y="118" fill="#FFD270" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">c730d19</text>
-        <text x="132" y="118" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="12.5">Orchestrate-Dec · Budget &amp; 5-Pillar Agent</text>
+        <text x="66" y="118" fill="#FFD270" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">f8ba7dd</text>
+        <text x="132" y="118" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="12.5">Safety-Monitoring-CNN · 4-Class CCTV PPE</text>
       </g><g>
         <rect x="42" y="148" width="12" height="12" rx="2" fill="#FFD270">
           <animate attributeName="opacity" values="0.2;1;1;0.3" keyTimes="0;0.22;0.88;1" dur="9s" begin="0.56s" repeatCount="indefinite"/>
         </rect>
-        <text x="66" y="158" fill="#FFD270" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">7a19f02</text>
-        <text x="132" y="158" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="12.5">Orchestrate-Oct · GDPR Ghost Data Auditor</text>
+        <text x="66" y="158" fill="#FFD270" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">757530f</text>
+        <text x="132" y="158" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="12.5">Orchestrate-Sep · Buy or Wait Fin Agent</text>
       </g><g>
         <rect x="42" y="188" width="12" height="12" rx="2" fill="#FFD270">
           <animate attributeName="opacity" values="0.2;1;1;0.3" keyTimes="0;0.22;0.88;1" dur="9s" begin="0.84s" repeatCount="indefinite"/>
         </rect>
-        <text x="66" y="198" fill="#FFD270" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">5d40c88</text>
-        <text x="132" y="198" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="12.5">NeuralCanvas (website) · AI Art &amp; Video UI</text>
+        <text x="66" y="198" fill="#FFD270" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">d45bf6e</text>
+        <text x="132" y="198" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="12.5">Orchestrate-Oct · GDPR Ghost Data Auditor</text>
       </g><g>
         <rect x="42" y="228" width="12" height="12" rx="2" fill="#FFD270">
           <animate attributeName="opacity" values="0.2;1;1;0.3" keyTimes="0;0.22;0.88;1" dur="9s" begin="1.12s" repeatCount="indefinite"/>
         </rect>
-        <text x="66" y="238" fill="#FFD270" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">e194a8b</text>
-        <text x="132" y="238" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="12.5">n8n-AI-Lab · Self-Hosted Chat &amp; Sheets</text>
+        <text x="66" y="238" fill="#FFD270" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">6e90c2c</text>
+        <text x="132" y="238" fill="#EDEDED" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif" font-size="12.5">NeuralCanvas (website) · AI Art &amp; Video UI</text>
       </g>
 </svg>
