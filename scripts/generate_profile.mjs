@@ -158,14 +158,6 @@ async function fetchLiveStats(fallback) {
           isFork
           stargazerCount
           primaryLanguage { name }
-          defaultBranchRef {
-            target {
-              ... on Commit {
-                abbreviatedOid
-                messageHeadline
-              }
-            }
-          }
           languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
             edges { size node { name } }
           }
@@ -235,13 +227,12 @@ async function fetchLiveStats(fallback) {
       languages = top;
     }
 
-    // Build live Major Projects Git Log from latest pushed non-excluded owned repos
+    // Build live Major Projects list from latest pushed non-excluded owned repos
     const majorLogs = visibleRepos.slice(0, 5).map((r) => {
       const key = (r.name || '').toLowerCase();
       const curated = CURATED_REPO_COPY[key];
-      const sha = r.defaultBranchRef?.target?.abbreviatedOid || 'main';
       const rawHeadline = curated?.logLabel || `${r.name}${r.description ? ` · ${r.description}` : ''}`;
-      return [sha, truncate(rawHeadline, 42)];
+      return truncate(rawHeadline, 48);
     });
 
     // Build live Featured Projects: pinned first, then any newly uploaded public repos, then core flagships
@@ -345,10 +336,10 @@ function buildHeaderMatrixSvg(matrix) {
     <mask id="rainMask">
       <rect x="20" y="44" width="280" height="280" fill="#000"/>
       ${Array.from({ length: M }, (_, c) => {
-        const delay = (((c * 37 + c * c * 11 + 5) % 29) * 0.04).toFixed(2);
+        const delay = (((c * 37 + c * c * 11 + 5) % 29) * 0.01).toFixed(2);
         const cx = 20 + c * 4;
         return `<rect x="${cx}" y="44" width="4.1" height="280" fill="#fff">
-          <animateTransform attributeName="transform" type="translate" values="0,0;0,0;0,-280;0,0;0,0" keyTimes="0;0.54;0.64;0.88;1" dur="10s" begin="${delay}s" repeatCount="indefinite"/>
+          <animateTransform attributeName="transform" type="translate" values="0,0;0,0;0,-280;0,0;0,0" keyTimes="0;0.40;0.54;0.88;1" dur="2.5s" begin="${delay}s" repeatCount="indefinite"/>
         </rect>`;
       }).join('')}
     </mask>`;
@@ -358,11 +349,11 @@ function buildHeaderMatrixSvg(matrix) {
     .join('');
 
   const rainDrops = Array.from({ length: M }, (_, c) => {
-    const delay = (((c * 37 + c * c * 11 + 5) % 29) * 0.04).toFixed(2);
+    const delay = (((c * 37 + c * c * 11 + 5) % 29) * 0.01).toFixed(2);
     const x = (20 + c * 4 + 0.35).toFixed(2);
     return `<rect x="${x}" y="38" width="3.3" height="10" rx="0.8" fill="${PALETTE.hi}" opacity="0">
-      <animateTransform attributeName="transform" type="translate" values="0,0;0,0;0,292;0,292" keyTimes="0;0.64;0.88;1" dur="10s" begin="${delay}s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0;0.95;0.95;0;0" keyTimes="0;0.63;0.65;0.86;0.89;1" dur="10s" begin="${delay}s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,0;0,292;0,292" keyTimes="0;0.54;0.88;1" dur="2.5s" begin="${delay}s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;0.95;0.95;0;0" keyTimes="0;0.53;0.55;0.86;0.89;1" dur="2.5s" begin="${delay}s" repeatCount="indefinite"/>
     </rect>`;
   }).join('');
 
@@ -387,9 +378,9 @@ function buildHeaderMatrixSvg(matrix) {
       const isLit = nameCols[c][r] === 1;
       if (isLit) {
         const hi = (c + r) % 4 === 0 ? PALETTE.sq[4] : PALETTE.sq[3];
-        const delay = ((c / nameCols.length) * 1.1).toFixed(2);
+        const delay = ((c / nameCols.length) * 0.28).toFixed(2);
         nameSquares += `<rect x="${x}" y="${y}" width="${boxN - 2}" height="${boxN + 1}" rx="1.5" fill="${hi}">
-          <animate attributeName="fill" values="${hi};${hi};${PALETTE.sq[0]};${PALETTE.hi};${hi};${hi}" keyTimes="0;0.54;0.64;0.76;0.88;1" dur="10s" begin="${delay}s" repeatCount="indefinite"/>
+          <animate attributeName="fill" values="${hi};${hi};${PALETTE.sq[0]};${PALETTE.hi};${hi};${hi}" keyTimes="0;0.40;0.54;0.71;0.88;1" dur="2.5s" begin="${delay}s" repeatCount="indefinite"/>
         </rect>`;
       } else {
         const accentSpark = (c * 19 + r * 11) % 17 === 0 ? PALETTE.sq[1] : PALETTE.sq[0];
@@ -420,15 +411,15 @@ function buildMajorProjectsSvg(majorLogs) {
     <animate attributeName="stroke-dashoffset" values="165;0;0;165" keyTimes="0;0.28;0.88;1" dur="9s" repeatCount="indefinite"/>
   </line>`;
   const rows = commits
-    .map(([hash, msg], i) => {
+    .map((entry, i) => {
+      const msg = Array.isArray(entry) ? (entry[1] ?? entry[0] ?? '') : String(entry || '');
       const y = 74 + i * 40;
       const b = (i * 0.28).toFixed(2);
       return `<g>
         <rect x="42" y="${y - 6}" width="12" height="12" rx="2" fill="${PALETTE.sq[4]}">
           <animate attributeName="opacity" values="0.2;1;1;0.3" keyTimes="0;0.22;0.88;1" dur="9s" begin="${b}s" repeatCount="indefinite"/>
         </rect>
-        <text x="66" y="${y + 4}" fill="${PALETTE.sq[4]}" font-family="${FONT_MONO}" font-size="12" font-weight="700">${esc(hash)}</text>
-        <text x="132" y="${y + 4}" fill="${PALETTE.txt}" font-family="${FONT_SANS}" font-size="12.5">${esc(msg)}</text>
+        <text x="68" y="${y + 4}" fill="${PALETTE.txt}" font-family="${FONT_SANS}" font-size="12.5">${esc(msg)}</text>
       </g>`;
     })
     .join('');
