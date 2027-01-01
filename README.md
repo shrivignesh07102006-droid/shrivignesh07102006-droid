@@ -23,17 +23,17 @@
   <a href="https://github.com/shrivignesh07102006-droid/hyperswitch">
     <img src="assets/project-slot-1.svg" alt="hyperswitch" width="49%" />
   </a>
-  <a href="https://github.com/shrivignesh07102006-droid/Construction-Site-Safety-Monitoring-System">
-    <img src="assets/project-slot-2.svg" alt="Construction-Site-Safety-Monitoring-System" width="49%" />
+  <a href="https://github.com/shrivignesh07102006-droid/flywheel">
+    <img src="assets/project-slot-2.svg" alt="flywheel" width="49%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/shrivignesh07102006-droid/HACKERRANK-HACKATHON-December-EDITION">
-    <img src="assets/project-slot-3.svg" alt="HackerRank Orchestrate AI Trilogy" width="49%" />
+  <a href="https://github.com/shrivignesh07102006-droid/Construction-Site-Safety-Monitoring-System">
+    <img src="assets/project-slot-3.svg" alt="Construction-Site-Safety-Monitoring-System" width="49%" />
   </a>
-  <a href="https://github.com/shrivignesh07102006-droid/website">
-    <img src="assets/project-slot-4.svg" alt="NeuralCanvas (website)" width="49%" />
+  <a href="https://github.com/shrivignesh07102006-droid/HACKERRANK-HACKATHON-December-EDITION">
+    <img src="assets/project-slot-4.svg" alt="HackerRank Orchestrate AI Trilogy" width="49%" />
   </a>
 </p>
 <!-- FEATURED_PROJECTS:END -->
